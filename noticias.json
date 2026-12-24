@@ -1,4 +1,28 @@
-{"versao":"v0.2.1",
-"pt":["<b>Jogo online</b>: veja outros jogadores no mapa e converse no chat","<b>Berserker completo</b>: 5 skills, com a ultimate Ruptura do Céu e o Redemoinho de Aço","<b>Pets, boosts, ouro e XP</b> podem cair dos monstros","<b>Inventário novo</b>, com troca de classe e comparação de itens","<b>Launcher</b>: o jogo se atualiza sozinho"],
-"en":["<b>Online play</b>: see other players on the map and chat with them","<b>Full Berserker</b>: 5 skills, with the Sky Rupture ultimate and Steel Whirlwind","<b>Pets, boosts, gold and XP</b> can drop from monsters","<b>New inventory</b> with class switching and item comparison","<b>Launcher</b>: the game updates itself"],
-"destaque":{"img":"arte/noticia1.jpg","pt":["Pré-alpha aberta","Crie o seu herói e atravesse o Vale do Despertar até o Portão de Pedraluz."],"en":["Pre-alpha is open","Create your hero and cross the Awakening Vale to the Gate of Pedraluz."]}}
+{
+ "versao": "v0.3.0",
+ "pt": [
+  "<b>Um servidor só</b>: todos jogam juntos, com os mesmos monstros",
+  "<b>Horário</b>: o servidor abre quando a equipe está jogando; veja o status aqui no launcher",
+  "<b>Contas novas</b>: agora a conta fica no servidor; quem jogou antes precisa criar de novo",
+  "<b>Mais segurança</b> contra trapaças e para a sua senha",
+  "<b>Correções</b>: a mochila mostra sempre a sua classe certa"
+ ],
+ "en": [
+  "<b>One server</b>: everyone plays together, with the same monsters",
+  "<b>Hours</b>: the server opens when the team is playing; check the status here in the launcher",
+  "<b>New accounts</b>: accounts now live on the server; earlier players need to create one again",
+  "<b>Better protection</b> against cheating and for your password",
+  "<b>Fixes</b>: the bag always shows your correct class"
+ ],
+ "destaque": {
+  "img": "arte/noticia1.jpg",
+  "pt": [
+   "Pré-alpha aberta",
+   "Crie o seu herói e atravesse o Vale do Despertar até o Portão de Pedraluz."
+  ],
+  "en": [
+   "Pre-alpha is open",
+   "Create your hero and cross the Awakening Vale to the Gate of Pedraluz."
+  ]
+ }
+}
