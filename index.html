@@ -9,11 +9,15 @@
 </head>
 <body>
 <header class="topo"><a class="marca" href="#inicio"><img src="img/icone.png" alt=""><b>Lost Worlds Legends</b></a>
-  <nav><a href="#jogo" data-t="mJogo"></a><a href="#classes" data-t="mClasses"></a><a href="#novidades" data-t="mNov"></a><a href="#baixar" data-t="mBaixar"></a></nav>
+  <nav><a href="#sobre" data-t="mSobre"></a><a href="#jogo" data-t="mJogo"></a><a href="#classes" data-t="mClasses"></a><a href="#novidades" data-t="mNov"></a><a href="#baixar" data-t="mBaixar"></a></nav>
   <div class="lado"><div class="lang"><button data-lang="pt">PT</button><button data-lang="en">EN</button></div><a class="discord" href="https://discord.gg/TJSHmEQEyE" rel="noopener">Discord</a></div>
 </header>
 
 <section class="heroi" id="inicio"><div class="slides" aria-hidden="true"></div>
+  <aside class="obra" aria-labelledby="obraT">
+    <div class="agora"><h2 id="obraT" data-t="hObra"></h2><ul id="agora"></ul><p id="resumo"></p></div>
+    <div class="total"><p><span data-t="tObra"></span><b id="pct"></b></p><div class="barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-labelledby="obraT"><i></i></div></div>
+  </aside>
   <div class="dentro">
     <img class="titulo" src="img/titulo.png" alt="Lost Worlds Legends">
     <p class="lema" data-t="lema"></p><p class="sub" data-t="sub"></p>
@@ -21,6 +25,10 @@
     <p class="idade" data-t="idade"></p>
     <p class="versao"><span data-t="vAtual"></span> <b id="versao">…</b></p>
   </div>
+</section>
+
+<section id="sobre" class="faixa sobre"><h2 data-t="hSobre"></h2>
+  <div class="texto"><p data-t="s1"></p><p data-t="s2"></p><p data-t="s3"></p></div>
 </section>
 
 <section id="jogo" class="faixa"><h2 data-t="hJogo"></h2>
@@ -37,6 +45,13 @@
     <article class="c1"><div class="par"><img src="img/berserker.png" alt="" loading="lazy"></div><h3>Berserker</h3><p data-t="cB"></p></article>
     <article class="c2"><div class="par"><img src="img/ladino.png" alt="" loading="lazy"></div><h3 data-t="nL"></h3><p data-t="cL"></p></article>
     <article class="c3"><div class="par"><img src="img/mago.png" alt="" loading="lazy"></div><h3 data-t="nM"></h3><p data-t="cM"></p></article>
+  </div>
+</section>
+
+<section id="futuro" class="faixa"><h2 data-t="hFut"></h2><p class="intro" data-t="iFut"></p>
+  <div class="futuro">
+    <div><h3 data-t="f1"></h3><p data-t="g1"></p></div><div><h3 data-t="f2"></h3><p data-t="g2"></p></div><div><h3 data-t="f3"></h3><p data-t="g3"></p></div>
+    <div><h3 data-t="f4"></h3><p data-t="g4"></p></div><div><h3 data-t="f5"></h3><p data-t="g5"></p></div><div><h3 data-t="f6"></h3><p data-t="g6"></p></div>
   </div>
 </section>
 

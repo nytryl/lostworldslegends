@@ -1,0 +1,19 @@
+{
+ "pct": 28,
+ "agora": {
+  "pt": [
+   "Mecânicas básicas",
+   "Base do jogo",
+   "Progressão inicial"
+  ],
+  "en": [
+   "Core mechanics",
+   "Game foundation",
+   "Early progression"
+  ]
+ },
+ "resumo": {
+  "pt": "Classes e skills, telas de entrada novas e a base das missões e dos personagens do tutorial.",
+  "en": "Classes and skills, new entry screens and the groundwork for the tutorial quests and characters."
+ }
+}
