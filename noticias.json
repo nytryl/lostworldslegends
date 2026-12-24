@@ -1,18 +1,18 @@
 {
- "versao": "v0.3.0",
+ "versao": "v0.4.0",
  "pt": [
-  "<b>Um servidor só</b>: todos jogam juntos, com os mesmos monstros",
-  "<b>Horário</b>: o servidor abre quando a equipe está jogando; veja o status aqui no launcher",
-  "<b>Contas novas</b>: agora a conta fica no servidor; quem jogou antes precisa criar de novo",
-  "<b>Mais segurança</b> contra trapaças e para a sua senha",
-  "<b>Correções</b>: a mochila mostra sempre a sua classe certa"
+  "<b>Ladino completo</b>: 5 skills, venenos que acumulam e muita esquiva",
+  "<b>Mago completo</b>: 5 skills de fogo, gelo e vento",
+  "<b>Combate em movimento</b>: ataque e use skills andando; um clique seleciona, o segundo ataca",
+  "<b>Telas de entrada novas</b>: classe, cores e skills numa tela só",
+  "<b>O mascote chegou</b>: a raposa mística é o novo símbolo do jogo"
  ],
  "en": [
-  "<b>One server</b>: everyone plays together, with the same monsters",
-  "<b>Hours</b>: the server opens when the team is playing; check the status here in the launcher",
-  "<b>New accounts</b>: accounts now live on the server; earlier players need to create one again",
-  "<b>Better protection</b> against cheating and for your password",
-  "<b>Fixes</b>: the bag always shows your correct class"
+  "<b>Rogue complete</b>: 5 skills, stacking poisons and plenty of dodging",
+  "<b>Mage complete</b>: 5 skills of fire, ice and wind",
+  "<b>Combat on the move</b>: attack and cast while walking; one click selects, the second attacks",
+  "<b>New entry screens</b>: class, colors and skills on a single screen",
+  "<b>Meet the mascot</b>: the mystic fox is the new symbol of the game"
  ],
  "destaque": {
   "img": "arte/noticia1.jpg",
