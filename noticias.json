@@ -1,18 +1,22 @@
 {
- "versao": "v0.4.0",
+ "versao": "v0.5.0",
  "pt": [
-  "<b>Ladino completo</b>: 5 skills, venenos que acumulam e muita esquiva",
-  "<b>Mago completo</b>: 5 skills de fogo, gelo e vento",
-  "<b>Combate em movimento</b>: ataque e use skills andando; um clique seleciona, o segundo ataca",
-  "<b>Telas de entrada novas</b>: classe, cores e skills numa tela só",
-  "<b>O mascote chegou</b>: a raposa mística é o novo símbolo do jogo"
+  "<b>Saga 1 completa</b>: 44 missões em 12 lugares novos, com Glutor e Sálida, os Senhores do Abismo",
+  "<b>Chefes de verdade</b>: golpes carregados que avisam no chão, segunda fase e entrada em grande estilo",
+  "<b>Pedraluz</b>: praça, mercado, lojas, banco, forja, taverna e o Quarto do Espelho",
+  "<b>Sets no corpo</b>: capa e capacete dos chefes, refino, cores e coleção",
+  "<b>Facções, guildas, títulos</b>, missões extras e contratos de caça",
+  "<b>Desafio Heroico e Lendário</b> e a Arena de treino do Rufo",
+  "<b>Mac</b> em beta, no site"
  ],
  "en": [
-  "<b>Rogue complete</b>: 5 skills, stacking poisons and plenty of dodging",
-  "<b>Mage complete</b>: 5 skills of fire, ice and wind",
-  "<b>Combat on the move</b>: attack and cast while walking; one click selects, the second attacks",
-  "<b>New entry screens</b>: class, colors and skills on a single screen",
-  "<b>Meet the mascot</b>: the mystic fox is the new symbol of the game"
+  "<b>Full Saga 1</b>: 44 quests in 12 new places, with Glutor and Sálida, Lords of the Abyss",
+  "<b>Real boss fights</b>: charged attacks with ground warnings, a second phase and grand entrances",
+  "<b>Pedraluz</b>: plaza, market, shops, bank, forge, tavern and the Mirror Room",
+  "<b>Sets on your character</b>: capes and helmets from bosses, refining, dyes and collection",
+  "<b>Factions, guilds, titles</b>, side quests and hunting contracts",
+  "<b>Heroic and Legendary challenge</b> and Rufo's training Arena",
+  "<b>Mac</b> in beta, on the website"
  ],
  "destaque": {
   "img": "arte/noticia1.jpg",
