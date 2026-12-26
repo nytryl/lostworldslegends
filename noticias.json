@@ -1,21 +1,21 @@
 {
- "versao": "v0.5.0",
+ "versao": "v0.5.1",
  "pt": [
-  "<b>Saga 1 completa</b>: 44 missões em 12 lugares novos, com Glutor e Sálida, os Senhores do Abismo",
-  "<b>Chefes de verdade</b>: golpes carregados que avisam no chão, segunda fase e entrada em grande estilo",
-  "<b>Pedraluz</b>: praça, mercado, lojas, banco, forja, taverna e o Quarto do Espelho",
-  "<b>Sets no corpo</b>: capa e capacete dos chefes, refino, cores e coleção",
-  "<b>Facções, guildas, títulos</b>, missões extras e contratos de caça",
-  "<b>Desafio Heroico e Lendário</b> e a Arena de treino do Rufo",
+  "<b>Clique em outro jogador</b>: card com o rosto dele e o botão Opções",
+  "<b>Amigos e grupo</b> de até 4, com a vida de cada um na tela",
+  "<b>Chat por abas</b>: guilda, grupo e sussurro",
+  "<b>Convite para a guilda</b>, perfil, bloquear e reportar",
+  "<b>Personagens refeitos</b> no login e na criação, sem falhas no desenho",
+  "Quem está parado não aparece mais em pose de combate",
   "<b>Mac e Android</b> já rodam em teste; por enquanto seguimos só no Windows"
  ],
  "en": [
-  "<b>Full Saga 1</b>: 44 quests in 12 new places, with Glutor and Sálida, Lords of the Abyss",
-  "<b>Real boss fights</b>: charged attacks with ground warnings, a second phase and grand entrances",
-  "<b>Pedraluz</b>: plaza, market, shops, bank, forge, tavern and the Mirror Room",
-  "<b>Sets on your character</b>: capes and helmets from bosses, refining, dyes and collection",
-  "<b>Factions, guilds, titles</b>, side quests and hunting contracts",
-  "<b>Heroic and Legendary challenge</b> and Rufo's training Arena",
+  "<b>Click another player</b>: a card with their face and an Options button",
+  "<b>Friends and parties</b> of up to 4, with everyone's health on screen",
+  "<b>Chat tabs</b>: guild, party and whisper",
+  "<b>Guild invites</b>, profile, block and report",
+  "<b>Redrawn characters</b> on the login and creation screens",
+  "Idle players no longer show up in combat stance",
   "<b>Mac and Android</b> already run in testing; for now we continue on Windows only"
  ],
  "destaque": {
