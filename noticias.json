@@ -1,22 +1,22 @@
 {
- "versao": "v0.5.1",
+ "versao": "v0.6.0",
  "pt": [
-  "<b>Clique em outro jogador</b>: card com o rosto dele e o botão Opções",
-  "<b>Amigos e grupo</b> de até 4, com a vida de cada um na tela",
-  "<b>Chat por abas</b>: guilda, grupo e sussurro",
-  "<b>Convite para a guilda</b>, perfil, bloquear e reportar",
-  "<b>Personagens refeitos</b> no login e na criação, sem falhas no desenho",
-  "Quem está parado não aparece mais em pose de combate",
-  "<b>Mac e Android</b> já rodam em teste; por enquanto seguimos só no Windows"
+  "<b>Ato 2</b>: 12 lugares novos debaixo da montanha, com 4 guias e 19 missões extras",
+  "<b>Mapas maiores</b> no jogo inteiro, alguns com duas telas",
+  "<b>13 monstros do vazio</b> com desenho e animação próprios",
+  "<b>Fortalezas das 4 facções</b>, com líderes e missões que se repetem",
+  "<b>Chefes maiores</b>, do tamanho dos mapas novos",
+  "<b>Exclamações e setas novas</b>, mais fáceis de ver",
+  "Correr atrás de um monstro não troca mais de mapa sem querer"
  ],
  "en": [
-  "<b>Click another player</b>: a card with their face and an Options button",
-  "<b>Friends and parties</b> of up to 4, with everyone's health on screen",
-  "<b>Chat tabs</b>: guild, party and whisper",
-  "<b>Guild invites</b>, profile, block and report",
-  "<b>Redrawn characters</b> on the login and creation screens",
-  "Idle players no longer show up in combat stance",
-  "<b>Mac and Android</b> already run in testing; for now we continue on Windows only"
+  "<b>Act 2</b>: 12 new places beneath the mountain, with 4 guides and 19 side quests",
+  "<b>Bigger maps</b> across the game, some two screens wide",
+  "<b>13 void monsters</b> with their own art and animation",
+  "<b>Strongholds for all 4 factions</b>, with leaders and repeatable quests",
+  "<b>Bigger bosses</b> to match the new maps",
+  "<b>New markers and arrows</b>, easier to see",
+  "Chasing a monster no longer moves you to another map by accident"
  ],
  "destaque": {
   "img": "arte/noticia1.jpg",
