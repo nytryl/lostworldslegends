@@ -1,5 +1,5 @@
 {
- "pct": 28,
+ "pct": 29,
  "agora": {
   "pt": [
    "Mecânicas básicas",
@@ -10,10 +10,16 @@
    "Core mechanics",
    "Game foundation",
    "Early progression"
+  ],
+  "es": [
+   "Mecánicas básicas",
+   "Base del juego",
+   "Progresión inicial"
   ]
  },
  "resumo": {
-  "pt": "A primeira saga completa, o caminho do Ato 2, mapas maiores, as quatro facções com fortaleza e líder, sets, guildas e a Arena de treino.",
-  "en": "The first full saga, the road of Act 2, bigger maps, four factions with strongholds and leaders, gear sets, guilds and the training Arena."
+  "pt": "Castelo novo com Pátio de Chegada e Torre da Magia, forjas com runas, a Grande Obra da cidade e o jogo inteiro em português, inglês e espanhol.",
+  "en": "A new castle with an Arrival Park and the Tower of Magic, crafting with runes, the city's Great Work and the whole game in Portuguese, English and Spanish.",
+  "es": "Un castillo nuevo con Patio de Llegada y Torre de la Magia, forjas con runas, la Gran Obra de la ciudad y todo el juego en portugués, inglés y español."
  }
 }

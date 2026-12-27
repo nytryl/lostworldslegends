@@ -1,32 +1,48 @@
 {
- "versao": "v0.6.0",
+ "versao": "v0.7.0",
  "pt": [
-  "<b>Ato 2</b>: 12 lugares novos debaixo da montanha, com 4 guias e 19 missões extras",
-  "<b>Mapas maiores</b> no jogo inteiro, alguns com duas telas",
-  "<b>13 monstros do vazio</b> com desenho e animação próprios",
-  "<b>Fortalezas das 4 facções</b>, com líderes e missões que se repetem",
-  "<b>Chefes maiores</b>, do tamanho dos mapas novos",
-  "<b>Exclamações e setas novas</b>, mais fáceis de ver",
-  "Correr atrás de um monstro não troca mais de mapa sem querer"
+  "<b>Português, inglês e espanhol</b>: escolha o idioma na entrada ou nas Configurações",
+  "<b>Castelo novo</b>: um Pátio de Chegada com todo mundo por perto, a praça livre e a subida até a Torre da Magia",
+  "<b>Pátio das Forjas</b>: crie cristais, poções, elixires e bolsos para a mochila com o que os monstros largam",
+  "<b>Runas</b>: aprenda uma vez, encaixe na peça que quiser e troque de graça",
+  "<b>Grande Obra</b>: a cidade constrói junto, e todo mundo ganha 10% a mais de XP e ouro por um dia",
+  "<b>Cinco moradores novos</b>: Ícaro, Jade, Noa, Basílio e Maia, com 15 missões",
+  "<b>Rank de artesão</b> em cada oficina e três títulos novos",
+  "Monstros e chefes não ficam mais brancos enquanto estão atordoados"
  ],
  "en": [
-  "<b>Act 2</b>: 12 new places beneath the mountain, with 4 guides and 19 side quests",
-  "<b>Bigger maps</b> across the game, some two screens wide",
-  "<b>13 void monsters</b> with their own art and animation",
-  "<b>Strongholds for all 4 factions</b>, with leaders and repeatable quests",
-  "<b>Bigger bosses</b> to match the new maps",
-  "<b>New markers and arrows</b>, easier to see",
-  "Chasing a monster no longer moves you to another map by accident"
+  "<b>Portuguese, English and Spanish</b>: pick your language at login or in Settings",
+  "<b>New castle</b>: an Arrival Park with everyone close by, a clear square and the climb to the Tower of Magic",
+  "<b>Crafters' Courtyard</b>: make crystals, potions, elixirs and bag pockets from what monsters drop",
+  "<b>Runes</b>: learn one once, socket it into any piece and swap for free",
+  "<b>Great Work</b>: the city builds together, and everyone gets 10% more XP and gold for a day",
+  "<b>Five new residents</b>: Ícaro, Jade, Noa, Basílio and Maia, with 15 quests",
+  "<b>Artisan rank</b> in every workshop and three new titles",
+  "Monsters and bosses no longer stay white while stunned"
  ],
  "destaque": {
   "img": "arte/noticia1.jpg",
   "pt": [
-   "Pré-alpha aberta",
-   "Crie o seu herói e atravesse o Vale do Despertar até o Portão de Pedraluz."
+   "Um castelo novo te espera",
+   "Pátio de Chegada, Torre da Magia e forjas. A pré-alpha abre para testes de tempos em tempos: as datas saem no Discord."
   ],
   "en": [
-   "Pre-alpha is open",
-   "Create your hero and cross the Awakening Vale to the Gate of Pedraluz."
+   "A new castle awaits",
+   "Arrival Park, Tower of Magic and forges. The pre-alpha opens for testing from time to time: dates are posted on Discord."
+  ],
+  "es": [
+   "Un castillo nuevo te espera",
+   "Patio de Llegada, Torre de la Magia y forjas. La pre-alfa abre para pruebas de vez en cuando: las fechas salen en Discord."
   ]
- }
+ },
+ "es": [
+  "<b>Portugués, inglés y español</b>: elige el idioma en la entrada o en la Configuración",
+  "<b>Castillo nuevo</b>: un Patio de Llegada con todos cerca, la plaza libre y la subida a la Torre de la Magia",
+  "<b>Patio de las Forjas</b>: crea cristales, pociones, elixires y bolsillos para la mochila con lo que sueltan los monstruos",
+  "<b>Runas</b>: apréndela una vez, encájala en la pieza que quieras y cámbiala gratis",
+  "<b>Gran Obra</b>: la ciudad construye junta, y todos ganan 10% más de XP y oro por un día",
+  "<b>Cinco vecinos nuevos</b>: Ícaro, Jade, Noa, Basílio y Maia, con 15 misiones",
+  "<b>Rango de artesano</b> en cada taller y tres títulos nuevos",
+  "Los monstruos y jefes ya no se quedan blancos mientras están aturdidos"
+ ]
 }
