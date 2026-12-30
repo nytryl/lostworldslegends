@@ -1,48 +1,51 @@
 {
- "versao": "v0.7.0",
+ "versao": "v0.8.0",
  "pt": [
-  "<b>Português, inglês e espanhol</b>: escolha o idioma na entrada ou nas Configurações",
-  "<b>Castelo novo</b>: um Pátio de Chegada com todo mundo por perto, a praça livre e a subida até a Torre da Magia",
-  "<b>Pátio das Forjas</b>: crie cristais, poções, elixires e bolsos para a mochila com o que os monstros largam",
-  "<b>Runas</b>: aprenda uma vez, encaixe na peça que quiser e troque de graça",
-  "<b>Grande Obra</b>: a cidade constrói junto, e todo mundo ganha 10% a mais de XP e ouro por um dia",
-  "<b>Cinco moradores novos</b>: Ícaro, Jade, Noa, Basílio e Maia, com 15 missões",
-  "<b>Rank de artesão</b> em cada oficina e três títulos novos",
-  "Monstros e chefes não ficam mais brancos enquanto estão atordoados"
+  "<b>Saga 1, ato 2, O Escuro e o Ouro</b>: 13 mapas, 45 missões, a lamparina e três senhores para enfrentar: Umbrária, o Cavaleiro do Vazio e Avarro",
+  "<b>Salão dos Mundos</b>: o novo ponto de encontro, com portais vivos e o caminho pela Ladeira do Castelo",
+  "<b>Abertura animada</b>, com o personagem que você criou",
+  "<b>Três histórias extras</b>, com 9 mapas e 3 chefes",
+  "<b>Contratos do Drago</b>: caçadas sorteadas que nunca acabam",
+  "<b>11 cabelos novos</b>, na criação de personagem e no espelho do Narciso",
+  "<b>Berserker</b>: skills 1, 2 e ultimate refeitas; corridas refeitas em todas as classes",
+  "<b>Salão das Classes</b>: conheça a história das quatro lendas",
+  "<b>Tamanho do HUD</b> nas Configurações, e muitos consertos"
  ],
  "en": [
-  "<b>Portuguese, English and Spanish</b>: pick your language at login or in Settings",
-  "<b>New castle</b>: an Arrival Park with everyone close by, a clear square and the climb to the Tower of Magic",
-  "<b>Crafters' Courtyard</b>: make crystals, potions, elixirs and bag pockets from what monsters drop",
-  "<b>Runes</b>: learn one once, socket it into any piece and swap for free",
-  "<b>Great Work</b>: the city builds together, and everyone gets 10% more XP and gold for a day",
-  "<b>Five new residents</b>: Ícaro, Jade, Noa, Basílio and Maia, with 15 quests",
-  "<b>Artisan rank</b> in every workshop and three new titles",
-  "Monsters and bosses no longer stay white while stunned"
+  "<b>Saga 1, Act 2, The Dark and the Gold</b>: 13 maps, 45 quests, the lantern and three lords to face: Umbraria, the Void Knight and Avarro",
+  "<b>Hall of Worlds</b>: the new meeting place, with living portals and the way up through Castle Hill",
+  "<b>Animated opening</b>, starring the character you created",
+  "<b>Three side stories</b>, with 9 maps and 3 bosses",
+  "<b>Drago's contracts</b>: random hunts that never end",
+  "<b>11 new hairstyles</b>, in character creation and in Narciso's mirror",
+  "<b>Berserker</b>: skills 1, 2 and ultimate remade; running remade for every class",
+  "<b>Hall of Classes</b>: learn the story of the four legends",
+  "<b>HUD size</b> in Settings, and many fixes"
  ],
  "destaque": {
   "img": "arte/noticia1.jpg",
   "pt": [
-   "Um castelo novo te espera",
-   "Pátio de Chegada, Torre da Magia e forjas. A pré-alpha abre para testes de tempos em tempos: as datas saem no Discord."
+   "O escuro tem dono. O ouro também.",
+   "Desça a mina, acenda a lamparina e enfrente os Senhores do Abismo. A pré-alpha abre para testes de tempos em tempos: as datas saem no Discord."
   ],
   "en": [
-   "A new castle awaits",
-   "Arrival Park, Tower of Magic and forges. The pre-alpha opens for testing from time to time: dates are posted on Discord."
+   "The dark has an owner. So does the gold.",
+   "Go down the mine, light the lantern and face the Lords of the Abyss. The pre-alpha opens for testing from time to time: dates are posted on Discord."
   ],
   "es": [
-   "Un castillo nuevo te espera",
-   "Patio de Llegada, Torre de la Magia y forjas. La pre-alfa abre para pruebas de vez en cuando: las fechas salen en Discord."
+   "La oscuridad tiene dueño. El oro también.",
+   "Baja a la mina, enciende la lamparina y enfrenta a los Señores del Abismo. La pre-alfa abre para pruebas de vez en cuando: las fechas salen en Discord."
   ]
  },
  "es": [
-  "<b>Portugués, inglés y español</b>: elige el idioma en la entrada o en la Configuración",
-  "<b>Castillo nuevo</b>: un Patio de Llegada con todos cerca, la plaza libre y la subida a la Torre de la Magia",
-  "<b>Patio de las Forjas</b>: crea cristales, pociones, elixires y bolsillos para la mochila con lo que sueltan los monstruos",
-  "<b>Runas</b>: apréndela una vez, encájala en la pieza que quieras y cámbiala gratis",
-  "<b>Gran Obra</b>: la ciudad construye junta, y todos ganan 10% más de XP y oro por un día",
-  "<b>Cinco vecinos nuevos</b>: Ícaro, Jade, Noa, Basílio y Maia, con 15 misiones",
-  "<b>Rango de artesano</b> en cada taller y tres títulos nuevos",
-  "Los monstruos y jefes ya no se quedan blancos mientras están aturdidos"
+  "<b>Saga 1, acto 2, La Oscuridad y el Oro</b>: 13 mapas, 45 misiones, la lamparina y tres señores que enfrentar: Umbraria, el Caballero del Vacío y Avarro",
+  "<b>Salón de los Mundos</b>: el nuevo punto de encuentro, con portales vivos y el camino por la Cuesta del Castillo",
+  "<b>Apertura animada</b>, con el personaje que creaste",
+  "<b>Tres historias extra</b>, con 9 mapas y 3 jefes",
+  "<b>Contratos de Drago</b>: cacerías al azar que nunca terminan",
+  "<b>11 peinados nuevos</b>, en la creación de personaje y en el espejo de Narciso",
+  "<b>Berserker</b>: habilidades 1, 2 y definitiva rehechas; carreras rehechas en todas las clases",
+  "<b>Salón de las Clases</b>: conoce la historia de las cuatro leyendas",
+  "<b>Tamaño del HUD</b> en la Configuración, y muchos arreglos"
  ]
 }
