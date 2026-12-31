@@ -1,51 +1,39 @@
 {
- "versao": "v0.8.0",
+ "versao": "v0.8.1",
  "pt": [
-  "<b>Saga 1, ato 2, O Escuro e o Ouro</b>: 13 mapas, 45 missões, a lamparina e três senhores para enfrentar: Umbrária, o Cavaleiro do Vazio e Avarro",
-  "<b>Salão dos Mundos</b>: o novo ponto de encontro, com portais vivos e o caminho pela Ladeira do Castelo",
-  "<b>Abertura animada</b>, com o personagem que você criou",
-  "<b>Três histórias extras</b>, com 9 mapas e 3 chefes",
-  "<b>Contratos do Drago</b>: caçadas sorteadas que nunca acabam",
-  "<b>11 cabelos novos</b>, na criação de personagem e no espelho do Narciso",
-  "<b>Berserker</b>: skills 1, 2 e ultimate refeitas; corridas refeitas em todas as classes",
-  "<b>Salão das Classes</b>: conheça a história das quatro lendas",
-  "<b>Tamanho do HUD</b> nas Configurações, e muitos consertos"
+  "<b>Animações novas em todas as classes</b>: corrida e pose de descanso redesenhadas, com e sem arma",
+  "<b>Berserker</b>: ataques, skills e queda redesenhados, no homem e na mulher",
+  "<b>Ladino e Maga</b>: golpes ajustados para um movimento mais natural",
+  "<b>Aviso de Caps Lock</b> na hora de digitar a senha",
+  "<b>Vídeo novo no YouTube</b>: tudo o que mudou no jogo, em um minuto e meio"
  ],
  "en": [
-  "<b>Saga 1, Act 2, The Dark and the Gold</b>: 13 maps, 45 quests, the lantern and three lords to face: Umbraria, the Void Knight and Avarro",
-  "<b>Hall of Worlds</b>: the new meeting place, with living portals and the way up through Castle Hill",
-  "<b>Animated opening</b>, starring the character you created",
-  "<b>Three side stories</b>, with 9 maps and 3 bosses",
-  "<b>Drago's contracts</b>: random hunts that never end",
-  "<b>11 new hairstyles</b>, in character creation and in Narciso's mirror",
-  "<b>Berserker</b>: skills 1, 2 and ultimate remade; running remade for every class",
-  "<b>Hall of Classes</b>: learn the story of the four legends",
-  "<b>HUD size</b> in Settings, and many fixes"
+  "<b>New animations for every class</b>: running and idle pose redrawn, with and without a weapon",
+  "<b>Berserker</b>: attacks, skills and fall redrawn, for both male and female",
+  "<b>Rogue and female Mage</b>: moves adjusted to feel more natural",
+  "<b>Caps Lock warning</b> when you type your password",
+  "<b>New video on YouTube</b>: everything that changed in the game, in a minute and a half"
  ],
  "destaque": {
   "img": "arte/noticia1.jpg",
   "pt": [
-   "O escuro tem dono. O ouro também.",
-   "Desça a mina, acenda a lamparina e enfrente os Senhores do Abismo. A pré-alpha abre para testes de tempos em tempos: as datas saem no Discord."
+   "Cada passo foi redesenhado.",
+   "Todas as classes correm e descansam de um jeito novo, e o Berserker refez os golpes um por um. A pré-alpha abre para testes de tempos em tempos: as datas saem no Discord."
   ],
   "en": [
-   "The dark has an owner. So does the gold.",
-   "Go down the mine, light the lantern and face the Lords of the Abyss. The pre-alpha opens for testing from time to time: dates are posted on Discord."
+   "Every step has been redrawn.",
+   "Every class runs and rests in a new way, and the Berserker redid every move. The pre-alpha opens for testing from time to time: dates are posted on Discord."
   ],
   "es": [
-   "La oscuridad tiene dueño. El oro también.",
-   "Baja a la mina, enciende la lamparina y enfrenta a los Señores del Abismo. La pre-alfa abre para pruebas de vez en cuando: las fechas salen en Discord."
+   "Cada paso fue redibujado.",
+   "Todas las clases corren y descansan de una forma nueva, y el Berserker rehízo sus golpes uno por uno. La pre-alfa abre para pruebas de vez en cuando: las fechas salen en Discord."
   ]
  },
  "es": [
-  "<b>Saga 1, acto 2, La Oscuridad y el Oro</b>: 13 mapas, 45 misiones, la lamparina y tres señores que enfrentar: Umbraria, el Caballero del Vacío y Avarro",
-  "<b>Salón de los Mundos</b>: el nuevo punto de encuentro, con portales vivos y el camino por la Cuesta del Castillo",
-  "<b>Apertura animada</b>, con el personaje que creaste",
-  "<b>Tres historias extra</b>, con 9 mapas y 3 jefes",
-  "<b>Contratos de Drago</b>: cacerías al azar que nunca terminan",
-  "<b>11 peinados nuevos</b>, en la creación de personaje y en el espejo de Narciso",
-  "<b>Berserker</b>: habilidades 1, 2 y definitiva rehechas; carreras rehechas en todas las clases",
-  "<b>Salón de las Clases</b>: conoce la historia de las cuatro leyendas",
-  "<b>Tamaño del HUD</b> en la Configuración, y muchos arreglos"
+  "<b>Animaciones nuevas en todas las clases</b>: carrera y pose de descanso redibujadas, con y sin arma",
+  "<b>Berserker</b>: ataques, habilidades y caída redibujados, en hombre y mujer",
+  "<b>Pícaro y Maga</b>: golpes ajustados para un movimiento más natural",
+  "<b>Aviso de Bloq Mayús</b> al escribir la contraseña",
+  "<b>Video nuevo en YouTube</b>: todo lo que cambió en el juego, en un minuto y medio"
  ]
 }
